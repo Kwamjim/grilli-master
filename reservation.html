@@ -1,0 +1,141 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book a Table - BOAT Restaurant</title>
+  <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Forum&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="./assets/css/style.css">
+  
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+
+  <header data-header>
+    <div class="container">
+      <a href="index.html" class="logo">
+        <span class="logo-text">BOAT</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" data-nav-toggler>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav data-navbar>
+        <ul>
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="menu.html" class="nav-link">Menu</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="testimonials.html" class="nav-link">Testimonials</a></li>
+          <li><a href="reservation.html" class="nav-link active">Book a Table</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="section reservation page-section" id="reservation">
+    <div class="container">
+      <h2 class="section-title text-center">Book a Table</h2>
+      <div class="reservation-grid">
+        <form class="reservation-form" method="post" action="./api/reservation.php" data-endpoint="./api/reservation.php">
+          <h3 class="form-title">Online Reservation</h3>
+          <p class="form-text">
+            Booking request <a href="tel:+233257248539" class="link">+233 257248539</a>
+            or fill out the form below
+          </p>
+
+          <div class="input-row">
+            <input type="text" name="name" placeholder="Your Name" required class="input-field">
+            <input type="tel" name="phone" placeholder="Phone Number" required class="input-field">
+          </div>
+
+          <div class="input-row input-row-3">
+            <select name="person" required class="input-field">
+              <option value="">Number of Guests</option>
+              <option value="1-person">1 Person</option>
+              <option value="2-person">2 Person</option>
+              <option value="3-person">3 Person</option>
+              <option value="4-person">4 Person</option>
+              <option value="5-person">5 Person</option>
+              <option value="6-person">6 Person</option>
+              <option value="7-person">7 Person</option>
+            </select>
+
+            <input type="date" name="reservation-date" required class="input-field">
+
+            <select name="time" required class="input-field">
+              <option value="">Select Time</option>
+              <option value="08:00am">08:00 am</option>
+              <option value="09:00am">09:00 am</option>
+              <option value="10:00am">10:00 am</option>
+              <option value="11:00am">11:00 am</option>
+              <option value="12:00pm">12:00 pm</option>
+              <option value="01:00pm">01:00 pm</option>
+              <option value="02:00pm">02:00 pm</option>
+              <option value="03:00pm">03:00 pm</option>
+              <option value="04:00pm">04:00 pm</option>
+              <option value="05:00pm">05:00 pm</option>
+              <option value="06:00pm">06:00 pm</option>
+              <option value="07:00pm">07:00 pm</option>
+              <option value="08:00pm">08:00 pm</option>
+              <option value="09:00pm">09:00 pm</option>
+              <option value="10:00pm">10:00 pm</option>
+            </select>
+          </div>
+
+          <textarea name="message" placeholder="Special requests or dietary requirements" rows="5" class="input-field"></textarea>
+
+          <button type="submit" class="btn btn-secondary">
+            <span class="text text-1">Book A Table</span>
+            <span class="text text-2" aria-hidden="true">Book A Table</span>
+          </button>
+        </form>
+
+        <div class="reservation-info">
+          <h3 class="info-title">Restaurant Info</h3>
+          
+          <div class="info-item">
+            <p class="info-label">Booking Request</p>
+            <a href="tel:+233257248539" class="info-text">+233 257248539</a>
+          </div>
+
+          <div class="separator"></div>
+
+          <div class="info-item">
+            <p class="info-label">Location</p>
+            <p class="info-text">1st Ragoon Street<br>Cantonments, Accra</p>
+          </div>
+
+          <div class="info-item">
+            <p class="info-label">Lunch Time</p>
+            <p class="info-text">Monday to Sunday<br>11:00 am - 2:30 pm</p>
+          </div>
+
+          <div class="info-item">
+            <p class="info-label">Dinner Time</p>
+            <p class="info-text">Monday to Sunday<br>05:00 pm - 10:00 pm</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="copyright">&copy; 2024 BOAT Restaurant. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="./assets/js/script.js"></script>
+
+</body>
+</html> 

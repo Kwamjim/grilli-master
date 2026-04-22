@@ -1,0 +1,7 @@
+.vscode/
+storage/*.jsonl
+storage/*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
